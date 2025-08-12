@@ -1,0 +1,19 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #ce3a3a;
+  padding: 50px;
+}
+
+.container {
+  background: #ce3a3a;
+  padding: 30px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px;
+  font-size: 16px;
+}
